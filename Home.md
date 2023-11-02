@@ -1,3 +1,6 @@
-# Amazeon Design Docuements
-+
+# Amazeon Design Documents
+[Amazeon Live](doesntworkyet)
++[Core Functionality]
+
+
 
