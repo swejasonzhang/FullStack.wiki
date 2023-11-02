@@ -1,6 +1,6 @@
 # Amazeon Design Documents
 [Amazeon Live](doesntworkyet)
-+[Core Functionality]
++[Core Functionality](doesntworkyet)
 
 
 
