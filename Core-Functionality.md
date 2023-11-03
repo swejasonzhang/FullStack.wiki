@@ -13,5 +13,7 @@ Amazeon, a clone of Amazon, is an e-commerce company that allows users to purcha
  * Be able to add to cart. Decrease the count of items in the cart. Completely remove the item from the cart.
  * Display the total cost of all the items in the cart.
 
-### Day 5: 
+### Day 5: Start implementing categories to search for items. Sort by the highest rating and most ratings.
+
+### Day 6: 
 
