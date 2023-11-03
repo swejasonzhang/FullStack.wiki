@@ -1,6 +1,6 @@
 Amazeon, a clone of Amazon, is an e-commerce company that allows users to purchase a wide range of products from life necessities or items of passion.  
 
-### [Day 1: Foundations]()
+### Day 1: Foundations
 * Set goals and execution for user auth and search functionality to search for items.
 * Have a baseline for adding items to the cart.
 
