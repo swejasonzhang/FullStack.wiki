@@ -1,5 +1,5 @@
 # Amazeon Design Documents
-[Amazeon Live]
+[Amazeon Live]()
 
 + [Core Functionality](https://github.com/Helionster/FullStack/wiki/Core-Functionality#core-functionality)
 
