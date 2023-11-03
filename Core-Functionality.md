@@ -1,5 +1,3 @@
-# Core Functionality
-
 Amazeon, a clone of Amazon, is an e-commerce company that allows users to purchase a wide range of products from life necessities or items of passion.  
 
 1. **Hosting (11/3/23)**
