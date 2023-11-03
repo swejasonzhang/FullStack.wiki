@@ -1,3 +1,5 @@
+# Core Functionality
+
 Amazeon, a clone of Amazon, is an e-commerce company that allows users to purchase a wide range of products from life necessities or items of passion.  
 
 ### Day 1: Foundations
@@ -13,7 +15,25 @@ Amazeon, a clone of Amazon, is an e-commerce company that allows users to purcha
  * Be able to add to cart. Decrease the count of items in the cart. Completely remove the item from the cart.
  * Display the total cost of all the items in the cart.
 
-### Day 5: Start implementing categories to search for items. Sort by the highest rating and most ratings.
+### Day 5: Catagories
+ * Start implementing categories to search for items. Sort by the highest ratings or else specified. 
+ * Have a search bar that autocompletes suggestions.
 
-### Day 6: 
+### Day 6: Recommendations / Comments
+ * Implement a recommendation engine that shows items based on your most recent searches.
+ * Be able to submit a rating on an item and give it user feedback.
+ 
+### Day 7: Overall Pick
+ * Implement an engine that shows which items are the best in terms of ratings and number of ratings.
+
+### Day 8: Production README
+
+# Bonus
+
+### Day 9: Deals 
+ * Have deals showing up on the home page that reduce the cost of the item by a certain percentage.
+
+### Day 10: Side Bars 
+ * Have sidebars on the home page that display the most frequently bought items in that category.
+
 
