@@ -1,8 +1,17 @@
 Amazeon, a clone of Amazon, is an e-commerce company that allows users to purchase a wide range of products from life necessities or items of passion.  
 
-1. **Hosting (11/3/23)**
+### Day 1: Foundations
+* Set goals and execution for user auth and search functionality to search for items.
+* Have a baseline for adding items to the cart.
 
-2. **Register User, Login and Demo Logic (11/4-5/23)**
- * Users can sign up and sign out, as well as the page rendering those changes.
+### Day 2-3: Register User, Login and Demo Logic
+ * Users can sign up and sign out, as well as the page renders those changes without refreshing.
  * There will be an option to Demo sign-in giving all access to the login logic.
  * Have an implementation where if you aren't logged in there are firewalls to what to can and can't do. ex. you can't rate or write reviews for items.
+
+### Day 4: Adjust the Quantity of Items In the Cart
+ * Be able to add to cart. Decrease the count of items in the cart. Completely remove the item from the cart.
+ * Display the total cost of all the items in the cart.
+
+### Day 5: 
+
