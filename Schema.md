@@ -10,7 +10,7 @@
  |   `session_token`  |    string     | not null, indexed, unique |
  |    `created_at     |    datetime   | not null                  |
  |    `uploaded_at    |    datetime   | not null                  |
-* __Index and Uniqueness On Username.**
+* **Index and Uniqueness On Username.**
 * **Index and Uniqueness On Email.**
 * 
 
