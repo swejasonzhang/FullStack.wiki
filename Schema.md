@@ -8,8 +8,8 @@
  |      `email`       |    string     | not null, indexed, unique |
  |  `password_digest` |    string     | not null                  |
  |   `session_token`  |    string     | not null, indexed, unique |
- |    `created_at     |    datetime   | not null                  |
- |    `uploaded_at    |    datetime   | not null                  |
+ |    `created_at`    |    datetime   | not null                  |
+ |    `uploaded_at`   |    datetime   | not null                  |
 * **Index and Uniqueness On Username.**
 * **Index and Uniqueness On Email.**
 * **Index and Uniqueness On Session Token.**
