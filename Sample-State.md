@@ -57,14 +57,14 @@
      }
    }
  }
- "ui": {
-   "loading": true/false
-   "modal": true/false
+ "UI": {
+   "loading": "True or False",
+   "modal": "True or False"
  },
  "errors": {
-   "login": ["Input for username and/or password was entered incorrectly."]
-   "registration": ["Email must be a valid layout. Password has to have a minimum length of 10 characters with a special character."]
-   "cart": ["You are not allowed to check out with items of the quantity of zero".]
+   "login": ["Input for username and/or password was entered incorrectly."],
+   "registration": ["Email must be a valid layout. Password has to have a minimum length of 10 characters with a special character."],
+   "cart": ["You are not allowed to check out with items of the quantity of zero."]
  },
  "session": {
    "currentUserId": 8
