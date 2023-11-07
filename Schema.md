@@ -12,5 +12,8 @@
  |    `uploaded_at    |    datetime   | not null                  |
 * **Index and Uniqueness On Username.**
 * **Index and Uniqueness On Email.**
-* 
+* **Index and Uniqueness On Session Token.**
+* **Has One Cart.**
+* **Has Many Lists.**
+* **Has Many Reviews.**
 
