@@ -24,7 +24,7 @@
  |        `id`        |    bigint     |  not null, primary key      |
  |       `name`       |    string     |  not null, indexed          |             
  |       `cost`       |    float      |  not null                   |
- |     `category`     |    string     |                             |   
+ |     `category`     |    string     |  not null                   |   
  |      `stock`       |    int        |  not null                   |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
