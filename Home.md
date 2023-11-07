@@ -3,6 +3,6 @@
 
 + [Core Functionality](https://github.com/Helionster/FullStack/wiki/Core-Functionality#core-functionality)
 + [Schema](https://github.com/Helionster/FullStack/wiki/Schema)
-
++ [Sample State]
 
 
