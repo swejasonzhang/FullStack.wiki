@@ -28,9 +28,9 @@
  |      `stock`       |    int        |  not null                   |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
-* **Has Many Reviews.
-* **Has Many Comments.
-* **Belongs To Cart. 
+* **Has Many Reviews.**
+* **Has Many Comments.**
+* **Belongs To Cart.** 
 
 ### `Carts`
  |    column name     |   data type   |           details           |     
@@ -40,8 +40,8 @@
  |       `item_id`    |    bigint     |  not null, indexed          |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
-* **Belongs To User.
-* **Has Many Items.
+* **Belongs To User.**
+* **Has Many Items.**
 
 ### `Reviews`
  |    column name     |   data type   |           details           |     
@@ -54,8 +54,8 @@
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
 
-* **Belongs To Users.
-* **Belongs To Items.
+* **Belongs To Users.**
+* **Belongs To Items.**
 
 
 
