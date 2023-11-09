@@ -6,15 +6,19 @@
   * `LoginForm`
 * `/signup`
   * `SignUpForm`
-* `/users/userId`
-  * `ProfileComponent`
-  * `ListIndex`
-    * `ListIndexItem`
-  * `CartIndex`
-    * `CartIndexItem`
 * `/lists/new`
   * `ListForm`
 * `/lists/:listId`
   * `ListShow`
 * `/lists/:listId/edit`
   * `ListForm`
+* `/items/:itemId`
+  * `ItemShow`
+* `/items/:itemId/reviews`
+  * `ItemReviews`
+* `/items/:itemId/reviews/new`
+  * `CreateReview`
+* `/cart`
+  * `CartShow`
+* `/cart/checkout`
+  * `CartCheckout`
