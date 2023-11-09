@@ -1,3 +1,0 @@
-# Frontend Routes
-
-# Backend Routes
