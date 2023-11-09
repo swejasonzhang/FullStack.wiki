@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### `Users`
+### `users`
  |    column name     |   data type   |           details           |     
  |--------------------|---------------|-----------------------------|
  |     `user_id`      |    bigint     |  not null, primary key      |
@@ -18,7 +18,7 @@
 * **Has Many Reviews.**
 * **Has Many Comments.**
 
-### `Items`
+### `items`
  |    column name     |   data type   |           details           |     
  |--------------------|---------------|-----------------------------|
  |        `id`        |    bigint     |  not null, primary key      |
@@ -33,7 +33,7 @@
 * **Has Many Comments.**
 * **Belongs To Cart.** 
 
-### `Carts`
+### `carts`
  |    column name     |   data type   |           details           |     
  |--------------------|---------------|-----------------------------|
  |        `id`        |    bigint     |  not null, primary key      |
@@ -45,7 +45,7 @@
 * **Belongs To User.**
 * **Has Many Items.**
 
-### `Reviews`
+### `reviews`
  |    column name     |   data type   |           details           |     
  |--------------------|---------------|-----------------------------|
  |        `id`        |    bigint     |  not null, primary key      |
