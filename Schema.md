@@ -34,7 +34,7 @@
 * **Belongs To Cart.** 
 
 ### `carts`
- |  **column name**   | **data type **|         **details**         |    
+ |  **column name**   | **data type** |         **details**         |    
  |--------------------|---------------|-----------------------------|
  |        `id`        |    bigint     |  not null, primary key      |
  |       `user_id`    |    bigint     |  not null, indexed          |             
