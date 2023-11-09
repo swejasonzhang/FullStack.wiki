@@ -1,5 +1,5 @@
 # HTML
- * `GET /` - `MainPageController#FrontendIndex`
+ * `GET /` - `StaticPagesController#FrontendIndex`
 
 # API Endpoints
 ## `users`  
