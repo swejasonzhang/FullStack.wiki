@@ -1,6 +1,6 @@
-# Amazeon Design Documents
+**Welcome To Amazeon!**
 
-## Welcome To Amazeon!
+# Amazeon Design Documents
 
 [Amazeon Live]()
 
