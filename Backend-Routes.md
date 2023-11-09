@@ -19,9 +19,9 @@
  * `DELETE /api/reviews/:id` - Delete a specific review.
  * `PUT /api/reviews/:id` - Edit a specific review.
 
-## `cart_items`
- * `POST /api/cart_items/` - Add an item into the user's cart.
- * `DELETE /api/cart_items/:id` - Remove item from the user's cart.
- * `PUT /api/cart_items/:id` - Change certain properties of the item aka change quantity of item.
+## `cart`
+ * `POST /api/cart/` - Add an item into the user's cart.
+ * `DELETE /api/cart/:id` - Remove item from the user's cart.
+ * `PUT /api/cart/:id` - Change certain properties of the item aka change quantity of item.
 
  
