@@ -28,6 +28,7 @@
  |      `stock`       |    int        |  not null                   |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
+* **Index On Name.**
 * **Has Many Reviews.**
 * **Has Many Comments.**
 * **Belongs To Cart.** 
@@ -40,6 +41,7 @@
  |       `item_id`    |    bigint     |  not null, indexed          |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
+* **Index On User_id and Item_id.**
 * **Belongs To User.**
 * **Has Many Items.**
 
@@ -53,7 +55,7 @@
  |      `item_id`     |    bigint     |  not null, indexed          |
  |    `created_at`    |   datetime    |  not null                   |
  |    `uploaded_at`   |   datetime    |  not null                   |
-
+* **Index On User_id and Item_id.**
 * **Belongs To Users.**
 * **Belongs To Items.**
 
