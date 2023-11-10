@@ -27,21 +27,19 @@
        "category": "Toy", 
        "stock": 2
    },
-   "cart": {
-     "cartItems": {
-       "1": {
-         "id": 1,
-         "userId": 7,
-         "itemId": 2,
-         "itemId": 23,
-         "itemId": 57
-       "2": {
-         "id": 2,
-         "userId": 13
-         "itemId": 73,
-         "itemId": 8,
-         "itemId": 673
-       }
+   "cartItems": {
+     "1": {
+       "id": 1,
+       "userId": 7,
+       "itemId": 2,
+       "itemId": 23,
+       "itemId": 57
+     "2": {
+       "id": 2,
+       "userId": 13
+       "itemId": 73,
+       "itemId": 8,
+       "itemId": 673
      }
    },
    "reviews": {
