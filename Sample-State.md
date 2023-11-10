@@ -4,8 +4,8 @@
    "users": {
      "1": {
        "id": 1,
-       "username": "mikerose",
-       "email": "mikerose@gmail.com"
+       "username": "mikeross",
+       "email": "mikeross@gmail.com"
       },
      "2": {
        "id": 2,
@@ -27,33 +27,36 @@
        "category": "Toy", 
        "stock": 2
    },
-   "carts": {
-     "1": {
-       "id": 1,
-       "user_id": 7,
-       "item_id": 2,
-       "item_id": 23,
-       "item_id": 57
-     "2": {
-       "id": 2,
-       "user_id": 13
-       "item_id": 73,
-       "item_id": 8,
-       "item_id": 673
+   "cart": {
+     "cartItems": {
+       "1": {
+         "id": 1,
+         "userId": 7,
+         "itemId": 2,
+         "itemId": 23,
+         "itemId": 57
+       "2": {
+         "id": 2,
+         "userId": 13
+         "itemId": 73,
+         "itemId": 8,
+         "itemId": 673
+       }
+     }
    },
    "reviews": {
      "1": {
         "id": 1,
         "body": "Very poor quality! Wouldn't recommend it to friends or family.",
         "rating": 2,
-        "user_id": 9,
-        "item_id": 39,
+        "userId": 9,
+        "itemId": 39,
      "1": {
         "id": 2,
         "body": "Amazing quality! Would recommend it to friends and family.",
         "rating": 5,
-        "user_id": 3,
-        "item_id": 56,
+        "userId": 3,
+        "itemId": 56,
      }
    }
  }
